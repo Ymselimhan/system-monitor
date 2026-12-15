@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- System Monitor logosu: PC Monitörü + Sistem Nabız Grafiği -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    
+    <!-- Monitör Çerçevesi / Ekran -->
+    <path
+        android:pathData="M33,34 h42 a4,4 0 0,1 4,4 v26 a4,4 0 0,1 -4,4 h-42 a4,4 0 0,1 -4,-4 v-26 a4,4 0 0,1 4,-4 z"
+        android:strokeColor="#38BDF8"
+        android:strokeWidth="3.2"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:fillColor="#1E293B" />
+
+    <!-- Ekran İçi PC Metrik / Nabız Grafiği -->
+    <path
+        android:pathData="M36,51 L44,51 L47.5,43 L52.5,59 L56,48 L59,51 L72,51"
+        android:strokeColor="#00E5FF"
+        android:strokeWidth="2.8"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:fillColor="#00000000" />
+
+    <!-- Monitör Boynu -->
+    <path
+        android:pathData="M54,68 L54,76"
+        android:strokeColor="#38BDF8"
+        android:strokeWidth="3.5"
+        android:strokeLineCap="round" />
+
+    <!-- Monitör Tabanı (Stand) -->
+    <path
+        android:pathData="M43,76 L65,76"
+        android:strokeColor="#38BDF8"
+        android:strokeWidth="3.5"
+        android:strokeLineCap="round" />
+
+    <!-- PC Güç Gösterge LED'i -->
+    <path
+        android:pathData="M69,64.5 A1.2,1.2 0 1,1 71.4,64.5 A1.2,1.2 0 1,1 69,64.5"
+        android:fillColor="#22C55E" />
+</vector>

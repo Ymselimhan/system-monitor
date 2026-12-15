@@ -1,0 +1,11 @@
+.gradle/
+build/
+*/build/
+.kotlin/
+local.properties
+.idea/
+__pycache__/
+*.apk
+*.pyc
+memory-bank/
+.agents/
